@@ -1,0 +1,12 @@
+{
+  "skill_name": "peled-writing-dna",
+  "distribution": "public-noncommercial",
+  "corpus_articles_metadata": 100,
+  "raw_articles_included": false,
+  "corpus_language": "English",
+  "corpus_years": "2021-2026",
+  "source_distiller": "https://github.com/larashero3-dotcom/writing-dna-skill",
+  "source_distiller_license": "PolyForm Noncommercial 1.0.0",
+  "source_distiller_notice": "Copyright (c) 2026 larashero3-dotcom",
+  "usage": "Writing DNA, metadata and scripts are public under the included license. Supply lawfully obtained full texts locally for five-paper reading."
+}
