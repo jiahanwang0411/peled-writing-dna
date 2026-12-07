@@ -1,0 +1,7 @@
+# Keep copyrighted paper full texts out of the public repository.
+peled-writing-dna/references/raw/*.md
+!peled-writing-dna/references/raw/.gitkeep
+
+# Local Python artifacts.
+__pycache__/
+*.py[cod]
